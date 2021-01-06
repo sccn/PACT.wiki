@@ -175,10 +175,7 @@ Statistical significance level was set to 1% with Bonferroni-Holm
 correction (Note: here, since we have only 2 items to compare, B-H is
 the same as Bonferroni).
 
-![thumb\|700px\|Figure 7. LFO 0.5Hz, HAS 3%, p \< 0.01, CI 95%. Top left,
-LFO-HAS parameter space scan results. Top right, Modulation Index.
-Bottom left, Mean Resultant Vector Length. Bottom right, phase-sorted
-HFO amplitudes.Figure](Pact0.5hz.png)
+![](Pact0.5hz.png)
 
 <i><p style="text-align: center">Figure 7. LFO 0.5Hz, HAS 3%, p < 0.01, CI 95%. Top left, LFO-HAS parameter space scan results. Top right, Modulation Index. Bottom left, Mean Resultant Vector Length. Bottom right, phase-sorted HFO amplitudes</p></i> 
 
@@ -194,11 +191,7 @@ deviates significantly from uniform, whereas Ch2 does not show this
 effect (Figure 7, bottom right). Note also the large difference in
 amplitude scales.
 
-![thumb\|700px\|Figure 8. LFO 1.5Hz, HAS 1.5%, p \< 0.01, CI 95%. Top
-right, Modulation Index. Bottom left, Mean Resultant Vector Length.
-Bottom right, Phase-sorted HFO amplitude. Note that the Ch1 Modulation
-Index is much larger than the confidence interval compared to Figure
-7.](Pact1.5hz.png) <i><p style="text-align: center">Figure 8. LFO 1.5Hz, HAS 1.5%, p < 0.01, CI 95%. Top right, Modulation Index. Bottom left, Mean Resultant Vector Length. Bottom right, Phase-sorted HFO amplitude. Note that the Ch1 Modulation Index is much larger than the confidence interval compared to Figure 7</p></i> 
+![](Pact1.5hz.png) <i><p style="text-align: center">Figure 8. LFO 1.5Hz, HAS 1.5%, p < 0.01, CI 95%. Top right, Modulation Index. Bottom left, Mean Resultant Vector Length. Bottom right, Phase-sorted HFO amplitude. Note that the Ch1 Modulation Index is much larger than the confidence interval compared to Figure 7</p></i> 
 
 Figure 8 shows the result of
 choosing the parameters (LFO 1.5 Hz, HAS 1.5%). Modulation Index, Mean
