@@ -1,9 +1,3 @@
----
-layout: default
-title: PACT
-parent: Other documents
----
-
 What is PACT?
 -------------
 
